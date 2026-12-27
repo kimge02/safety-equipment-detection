@@ -81,3 +81,11 @@ python3 scripts/train_one.py n 16 0.001
   방식(augmentation 등) 세부사항까지 논문과 100% 동일하다고 보장할 수는 없다.
 - ONNX 변환 및 실제 엣지 보드(Jetson/Raspberry Pi 등) 배포 벤치마크는 아직
   진행하지 않았다.
+
+<!-- docs:getting-started:e1c74876 -->
+## Getting Started
+
+Clone the repository and install the dependencies before running safety-equipment-detection locally.
+
+- Start the project and confirm it responds.
+<!-- /docs:getting-started:e1c74876 -->
