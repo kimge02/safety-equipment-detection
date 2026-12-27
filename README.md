@@ -81,3 +81,13 @@ python3 scripts/train_one.py n 16 0.001
   방식(augmentation 등) 세부사항까지 논문과 100% 동일하다고 보장할 수는 없다.
 - ONNX 변환 및 실제 엣지 보드(Jetson/Raspberry Pi 등) 배포 벤치마크는 아직
   진행하지 않았다.
+
+<!-- docs:configuration:dcc7da55 -->
+## Configuration
+
+Most settings for safety-equipment-detection have sensible defaults, but deployments usually override a few of them.
+
+- Restart the process after changing connection settings.
+- Put local overrides in the untracked configuration file.
+- Prefer environment variables in CI and production.
+<!-- /docs:configuration:dcc7da55 -->
