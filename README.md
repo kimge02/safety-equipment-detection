@@ -85,9 +85,7 @@ python3 scripts/train_one.py n 16 0.001
 <!-- docs:configuration:dcc7da55 -->
 ## Configuration
 
-Most settings for safety-equipment-detection have sensible defaults, but deployments usually override a few of them.
+Runtime settings are read from configuration files and environment variables.
 
-- Restart the process after changing connection settings.
-- Put local overrides in the untracked configuration file.
-- Prefer environment variables in CI and production.
+- Validate required settings on startup and fail fast.
 <!-- /docs:configuration:dcc7da55 -->
